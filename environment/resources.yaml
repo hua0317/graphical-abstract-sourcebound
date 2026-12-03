@@ -1,0 +1,41 @@
+schema: graphical-abstract-runtime-resources/1
+skill_root: /skills/weekly-skill
+input:
+  case: /input/case.json
+  task: /input/task.md
+work_dir: /app/work
+output_dir: /app/output
+python: ">=3.10"
+standard_library_only_core: true
+no_network_required: true
+optional_pdf_text_backends:
+  - pymupdf
+  - pdftotext
+  - pypdf
+svg_export_backend_order:
+  - cairosvg
+  - rsvg-convert
+  - inkscape
+  - pymupdf
+  - chromium/chrome/edge
+optional_validation:
+  - pillow
+  - pymupdf
+  - pdffonts
+locally_tested:
+  python: "3.11"
+  pymupdf: "2.0"
+  note: Dependencies are probed, never installed automatically; failed exports are reported honestly.
+resource_limits:
+  input_files: 100
+  single_input_bytes: 134217728
+  total_input_bytes: 536870912
+  extracted_text_characters: 2000000
+  export_megapixels_max: 100
+  run_case_default_seconds: 780
+submission:
+  max_text_files: 50
+  max_single_file_bytes: 512000
+  max_total_bytes: 2097152
+  binary_resources_allowed: false
+  symlinks_allowed: false
