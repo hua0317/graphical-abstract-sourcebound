@@ -1,0 +1,28 @@
+{
+  "schema_version": "source-bound-ga/3.0",
+  "case_id": "replace-from-case-json",
+  "mode": "abstract",
+  "canvas": {
+    "width": 1600,
+    "height": 900,
+    "dpi": 300,
+    "background": "#FFFFFF",
+    "font_family": "Arial, Noto Sans CJK SC, sans-serif",
+    "exports": ["png", "pdf"]
+  },
+  "layout": "hero",
+  "title": null,
+  "narrative": {
+    "problem": {"text": "", "eid": ""},
+    "method": {"text": "", "eid": ""},
+    "result": {"text": "", "eid": ""},
+    "conclusion": {"text": "", "eid": ""}
+  },
+  "panels": [],
+  "evidence": {},
+  "edit": {"source_file": "", "operations": [], "overlays": []},
+  "contract_values": {},
+  "uncertainties": [],
+  "human_confirm": [],
+  "limitations": []
+}
