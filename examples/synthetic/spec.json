@@ -1,0 +1,86 @@
+{
+  "schema_version": "source-bound-ga/3.0",
+  "case_id": "synthetic-reporter-demo",
+  "mode": "abstract",
+  "canvas": {
+    "width": 1600,
+    "height": 900,
+    "dpi": 300,
+    "background": "#FFFFFF",
+    "font_family": "Arial, sans-serif",
+    "exports": ["png", "pdf"]
+  },
+  "layout": "hero",
+  "title": null,
+  "narrative": {
+    "problem": {"text": "Does activator A change reporter R?", "eid": "E01"},
+    "method": {"text": "Treat cells with activator A and measure reporter activity", "eid": "E02"},
+    "result": {"text": "Activator A increased reporter R activity in three repeats per group", "eid": "E03"},
+    "conclusion": {"text": "Activator A activates reporter R in this synthetic experiment", "eid": "E04"}
+  },
+  "evidence": {
+    "E01": {"source_file": "paper.md", "locator": "paragraph 1", "quote": "This synthetic study asks whether activator A changes reporter R."},
+    "E02": {"source_file": "paper.md", "locator": "paragraph 2", "quote": "Cells were treated with activator A, and reporter activity was measured after treatment."},
+    "E03": {"source_file": "paper.md", "locator": "paragraph 3", "quote": "Activator A increased reporter R activity in three synthetic repeats per group."},
+    "E04": {"source_file": "paper.md", "locator": "paragraph 4", "quote": "Within this synthetic experiment, activator A is supported as an activator of reporter R."}
+  },
+  "panels": [
+    {
+      "id": "question",
+      "role": "problem",
+      "kind": "text",
+      "title": "",
+      "items": [{"text": "Activator-dependent reporter regulation", "eid": "E01"}]
+    },
+    {
+      "id": "pathway",
+      "role": "method",
+      "kind": "mechanism",
+      "title": "Experimental relation",
+      "eid": "E02",
+      "nodes": [
+        {"id": "a", "label": "Activator A", "kind": "molecule", "rank": 0, "lane": "main", "eid": "E02"},
+        {"id": "r", "label": "Reporter R", "kind": "process", "rank": 1, "lane": "main", "eid": "E03"}
+      ],
+      "edges": [
+        {"id": "activation", "source": "a", "target": "r", "relation": "activates", "putative": false, "eid": "E04"}
+      ]
+    },
+    {
+      "id": "activity-chart",
+      "role": "result",
+      "kind": "chart",
+      "title": "Reporter activity",
+      "eid": "E03",
+      "chart": {
+        "type": "bar",
+        "x_label": "Reporter",
+        "y_label": "Reporter activity",
+        "unit": "a.u.",
+        "show_values": true,
+        "data": {
+          "file": "measurements.csv",
+          "x_column": "readout",
+          "y_column": "activity",
+          "group_column": "treatment",
+          "filters": [],
+          "category_order": ["Reporter"],
+          "aggregation": "mean",
+          "error": {"kind": "se"}
+        }
+      }
+    },
+    {
+      "id": "interpretation",
+      "role": "conclusion",
+      "kind": "text",
+      "title": "",
+      "items": [{"text": "Supported activation within the tested system", "eid": "E04"}]
+    }
+  ],
+  "edit": {"source_file": "", "operations": [], "overlays": []},
+  "contract_values": {},
+  "uncertainties": [],
+  "human_confirm": [],
+  "limitations": []
+}
