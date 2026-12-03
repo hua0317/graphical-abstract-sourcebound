@@ -1,0 +1,10 @@
+{
+  "case_id": "synthetic-reporter-demo",
+  "output_contract": {
+    "editable_source": {"required": true, "description": "Editable SVG source"},
+    "export_artifact": {"required": true, "description": "PNG and PDF exports"},
+    "content_map": {"required": true, "description": "Element-to-source mapping"},
+    "compliance_checks": {"required": true, "description": "Actual validation report"},
+    "exceptions": {"required": false, "description": "Exceptions or limitations"}
+  }
+}
